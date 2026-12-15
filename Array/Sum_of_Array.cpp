@@ -10,6 +10,7 @@ The important statement is:
 */
 
 // Code
+
 #include <iostream>
 #include <vector>
 using namespace std;
